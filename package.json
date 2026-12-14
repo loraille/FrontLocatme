@@ -41,5 +41,8 @@
     "node-fetch": "2",
     "react-test-renderer": "^18"
   },
-  "private": true
+  "private": true,
+  "resolutions": {
+    "tar": "^8.0.0"
+  }
 }
